@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=8.0">
+    <title>Narein IT services</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1>Naren IT services</h1>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero">
+        <img src="images/earth.jpg" alt="Earth technology background">
+        <div class="container hero-content">
+            <h2>Your Trusted Technology Partner</h2>
+            <p>We provide customized IT solutions to help your business grow.</p>
+        </div>
+    </section>
+
+    <section id="services" class="container">
+        <h2>Our Services</h2>
+        <div class="service-list">
+            <div class="service-item">
+                <img src="images/network.jpg" alt="Network Setup">
+                <h3>Network Setup</h3>
+                <p>Design and implementation of secure and reliable networks.</p>
+            </div>
+            <div class="service-item">
+                <img src="images/cloud.jpg" alt="Cloud Solutions">
+                <h3>Cloud Solutions</h3>
+                <p>Migration and management of cloud infrastructure.</p>
+            </div>
+            <div class="service-item">
+                <img src="images/workgroup.jpg" alt="24/7 Support">
+                <h3>24/7 Support</h3>
+                <p>Round-the-clock monitoring and technical assistance.</p>
+            </div>
+            <div class="service-item">
+                <img src="images/compagnons-EJe6LqEjHpA-unsplash.jpg" alt="Outsourced IT Services">
+                <h3>Outsourced IT Services</h3>
+                <p>Comprehensive IT outsourcing solutions for businesses of all sizes.</p>
+            </div>
+            <div class="service-item">
+                <img src="images/netclip.jpg" alt="Software & Hardware Sales">
+                <h3>Software & Hardware Sales</h3>
+                <p>Premium software licenses and hardware solutions for your needs.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="container">
+        <h2>About Us</h2>
+        <p>Narein IT Services has been delivering quality technology solutions for over 10 years. Our team of experts is
+            committed to excellence and customer satisfaction.</p>
+    </section>
+
+    <section id="features" class="animated-section">
+        <div class="animated-bg"></div>
+        <div class="container features-content">
+            <h2>Why Choose Us?</h2>
+            <div class="feature-grid">
+                <div class="feature-card animate-fade-in">
+                    <h3>Expert Team</h3>
+                    <p>Highly trained professionals with 15+ years of experience.</p>
+                </div>
+                <div class="feature-card animate-fade-in">
+                    <h3>Fast Response</h3>
+                    <p>Average response time under 2 hours for any issues.</p>
+                </div>
+                <div class="feature-card animate-fade-in">
+                    <h3>Cost Effective</h3>
+                    <p>Affordable solutions without compromising quality.</p>
+                </div>
+                <div class="feature-card animate-fade-in">
+                    <h3>Scalable</h3>
+                    <p>Solutions that grow with your business needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>Contact Us</h2>
+        <form>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Naren IT Services. All rights reserved.</p>
+        </div>
+    </footer>
+    <script>
+        // slide service list based on mouse position
+        const list = document.querySelector('.service-list');
+        if (list) {
+            list.addEventListener('mousemove', e => {
+                const rect = list.getBoundingClientRect();
+                const x = e.clientX - rect.left; // position inside container
+                const percent = x / rect.width;
+                const scroll = percent * (list.scrollWidth - rect.width);
+                list.scrollTo({ left: scroll, behavior: 'smooth' });
+            });
+        }
+    </script>
+</body>
+
+</html>
